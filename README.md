@@ -33,3 +33,6 @@ Author
 Dharshini
 
 Cloud Computing | AWS Hands-on Practice
+## Project Screenshot
+
+![AWS Windows EC2](IMG_20261230_232036.jpg)
